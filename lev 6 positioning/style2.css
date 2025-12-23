@@ -1,0 +1,48 @@
+a{
+    color: rgb(43, 226, 70);
+    font-size: 20px;
+    left: 100px;
+}
+a:visited{
+    color: black;
+}
+a:hover{
+    color: crimson;
+}
+a:active{
+    color: blue;
+}
+button{
+    background-color: crimson;
+    color: azure;
+    block-size: 50px;
+    left: 250px;
+}
+button:hover{
+    background-color: grey;
+}
+button:active{
+    background-color: white;
+}
+/* li:nth-child(3)
+{
+    background-color: yellow;
+} */
+
+/* li:nth-child(odd){
+    background-color: aqua;
+}
+li:nth-child(even){
+    background-color:blue;
+    color: aliceblue;
+} */
+
+/* li:nth-child(5n+1)
+{
+    background-color: aqua;
+} */
+
+li:nth-child(2)
+{
+    background-color: aqua;
+}

@@ -1,0 +1,23 @@
+   body{
+    background-color: black;
+   }
+
+   h1{
+    background-color: white;
+   }
+
+   p{
+    background-color: grey;
+    color: white;
+   }
+   .odd
+   {
+      color: wheat;
+      background-color: aqua;
+   }
+   .even
+   {
+      color: aqua;
+      background-color: azure;
+   }
+   

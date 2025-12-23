@@ -1,0 +1,30 @@
+body{
+    background-color:#1b272b;
+}
+h1{
+    color: aqua;
+    border-top-style: dotted;
+    border-top-width: 0.4px;
+    border-left-style: dotted;
+    border-left-width: 0.4px;
+    border-bottom-style: dashed;
+    border-bottom-width: 1px;
+    border-right-style: dashed;
+    border-right-width: 1px;
+    border-top-color: beige;
+    border-bottom-color: aqua;
+    border-left-color: blue;
+    border-right-color: chartreuse;
+    border-radius: 10px;
+}
+#p1{
+    color: white;
+    border-style: dotted;
+    border-width: 0.2px;
+    border-color: aquamarine;
+    border-radius: 13px;
+    padding: 6px;;
+}
+p.odd{
+    color: whitesmoke;
+}

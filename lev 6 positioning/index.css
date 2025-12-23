@@ -1,0 +1,31 @@
+#box1
+{
+border: 1px solid;
+width: 300px;
+height: 300px;
+background-color: purple;
+
+position:sticky;
+
+bottom:0px;
+top: 0px;
+
+/* you can postin any box div to any origion where ever you wnt to  */
+/* top: 150px;
+left: 100px; */
+
+
+}
+#box2
+{
+border: 1px solid;
+width: 100px;
+height: 100px;
+background-color: rgb(40, 166, 124);
+
+position: absolute;
+
+top: 100px;;
+left: 100px;
+
+}

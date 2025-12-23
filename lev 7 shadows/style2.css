@@ -1,0 +1,26 @@
+#box1{
+    border: 1px solid;
+    width: 250px;
+    height: 250px;
+    font-size: 200px;
+    text-align: center;background-color: aqua;
+    
+
+    /* ALl catagories are come under the matrix */
+    transform:translateX(50px);
+    transform:translateY(50px);
+    transform:translate(50px, 50px);
+    transform: rotateX(180deg);
+    transform: rotateY(180deg);
+    transform: scaleX(2);
+    transform: scaleY(2);
+    transform: scale(2,2);
+    transform: skewX(45deg);
+    transform: skewY(45deg);
+    transform: skew(45deg, 45deg);
+
+
+    transform:matrix(2, 0, 0, 2, 0, 0);
+
+
+}

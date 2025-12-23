@@ -1,0 +1,17 @@
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid;
+    font-size: 18px;
+    background-color: blueviolet;
+
+    float: left;
+
+
+    /* Here we just talk about floating  */
+
+}
+
+p{
+    clear: left;
+}

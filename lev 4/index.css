@@ -1,0 +1,19 @@
+body
+{
+    background-image: url(Assistant.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+h1{
+   background-position: center;
+   background:linear-gradient(to left, rgb(1, 29, 40),rgb(12, 100, 122));
+   background-attachment: fixed;
+   background-repeat: no-repeat;
+}
+p{
+    background: linear-gradient( to right,skyblue, lightgreen);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
